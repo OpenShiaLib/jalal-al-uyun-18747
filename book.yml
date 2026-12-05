@@ -1,0 +1,20 @@
+slug: jalal-al-uyun-18747
+source_id: 18747
+source_key: "18747-fa-jalaol-oyon-alame-majlesi"
+title:
+  original: "جلاء العیون تاریخ چهارده معصوم علیهم السلام و مقتل سيد الشهداء علیه السلام"
+  en: "Jalal al-Uyun (with Maqtal)"
+author:
+  original: "محمدباقر بن محمدتقی علامه مجلسی"
+language: "fa"
+volume_count: 1
+license: free-publication (as declared by the collection; verify per volume before redistribution)
+status: raw-source
+outputs:
+  web: planned   # Astro static site from content/
+  pdf: planned   # context-lmtx, printable
+  translations: planned  # top-10 world languages, glossary-aligned
+provenance:
+  downloaded_via: ghbook_downloader.py (original URL not recorded)
+  archived_at: 2026-12-05
+  source_files_kept_verbatim: true
